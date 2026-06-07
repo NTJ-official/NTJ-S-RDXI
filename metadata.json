@@ -1,0 +1,6 @@
+{
+  "name": "PC Remote Play Controller",
+  "description": "Turn your phone into a customizable, low-latency gaming controller and console screen with live audio-video streaming, analog joysticks, relative swiping, and CoD Mobile layout customizer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
